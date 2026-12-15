@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turn cost estimate",
+    "description": "Shows an Estimated cost (CNY) row after Output in the Turn usage dialog, calculated from each model attempt's exact token usage and the configured CNY price book. It is an estimate, not a bill; an unconfigured route shows No quote available. The Host exposes the price book as volatile configuration, overrideable in the profile config."
+  }
+}

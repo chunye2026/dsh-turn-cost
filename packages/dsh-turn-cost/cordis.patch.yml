@@ -1,0 +1,5 @@
+# Adds the turn-cost Host plugin row. The browser half is loaded from the
+# package's dsh.client manifest and renders into Chat's usage-details slot.
+- insert:
+    - id: turn-cost
+      name: '@local/dsh-turn-cost'

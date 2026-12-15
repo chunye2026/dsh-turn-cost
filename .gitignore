@@ -1,0 +1,14 @@
+# Local dependency junction (points at the installed DSH snapshot)
+/node_modules/
+
+# Local rollback copies of installed DSH files
+/backups/
+
+# Uncropped verification capture contains unrelated workspace/session content
+/docs/verification/*.webp
+
+# Local logs and OS noise
+*.log
+.DS_Store
+Thumbs.db
+.ptc-repl-*
